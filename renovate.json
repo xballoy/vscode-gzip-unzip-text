@@ -8,10 +8,10 @@
     },
     {
       "matchPackageNames": ["@types/node"],
-      "allowedVersions": "<21"
+      "allowedVersions": "<23"
     },
     {
-      "matchPackageNames": ["@tsconfig/node20"],
+      "matchPackageNames": ["@tsconfig/node22"],
       "matchUpdateTypes": ["replacement"],
       "enabled": false
     }
