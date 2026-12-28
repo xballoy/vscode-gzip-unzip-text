@@ -60,7 +60,7 @@
     "@vscode/test-electron": "4.0.0",
     "@vscode/vsce": "4.1.1",
     "esbuild": "0.28.2",
-    "fast-check": "4.11.0",
+    "fast-check": "5.0.1",
     "typescript": "7.0.2"
   },
   "packageManager": "pnpm@12.23.0"
