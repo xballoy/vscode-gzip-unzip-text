@@ -15,7 +15,7 @@
   "publisher": "xballoy",
   "displayName": "Gzip / Unzip text",
   "engines": {
-    "vscode": "^1.98.0"
+    "vscode": "^1.101.0"
   },
   "categories": [
     "Other"
@@ -51,11 +51,11 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
     "@kjanat/actionlint": "1.17.1",
-    "@tsconfig/node20": "20.1.11",
+    "@tsconfig/node22": "22.0.8",
     "@tsconfig/strictest": "2.0.9",
     "@types/mocha": "10.0.10",
-    "@types/node": "20.19.43",
-    "@types/vscode": "1.98.0",
+    "@types/node": "22.20.8",
+    "@types/vscode": "1.101.0",
     "@vscode/test-cli": "0.0.16",
     "@vscode/test-electron": "4.0.0",
     "@vscode/vsce": "4.1.1",
