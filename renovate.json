@@ -11,6 +11,14 @@
       "allowedVersions": "<21"
     },
     {
+      "matchPackageNames": ["@vscode/test-cli"],
+      "allowedVersions": "<0.0.16"
+    },
+    {
+      "matchPackageNames": ["fast-check"],
+      "allowedVersions": "<5"
+    },
+    {
       "matchPackageNames": ["@tsconfig/node20"],
       "matchUpdateTypes": ["replacement"],
       "enabled": false
